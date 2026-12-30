@@ -3,7 +3,7 @@
 <img src="assets/hero.svg" width="100%" alt="Profile banner">
 
 <a href="https://linkedin.com/in/USERNAME"><img src="assets/linkedin.svg" width="31%" alt="LinkedIn"></a>
-<a href="https://github.com/USERNAME"><img src="assets/github.svg" width="31%" alt="GitHub"></a>
+<a href="https://github.com/SIG4D3V"><img src="assets/github.svg" width="31%" alt="GitHub"></a>
 <a href="mailto:kamu@example.com"><img src="assets/email.svg" width="31%" alt="Email"></a>
 
 <img src="assets/abilities.svg" width="100%" alt="Skills: recon, web pentest, hardening, log analysis">
